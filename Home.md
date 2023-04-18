@@ -17,6 +17,8 @@
 * Update the `sourcecode/dbt-build-order.cmake` file to build
   the OKS packages (`okssystem,oksdbinterfaces,oks,genconfig,oksutils,dal,oksconfig,dbe
   and dunedaqdal`) and `coremanager` before `appfwk` and `cpuburner` after `appfwk`.
+* Set the environment variable `TDAQ_DB_PATH` (see below). This must be done before building so that the code generation from OKS schema can find the schema of included packages.
+* `dbt-build` the code.
 
 ## Create an OKS configuration
 Copy the file `cpuburner/data/burn.data.xml` and edit it with the OKS database editor `dbe_main`.

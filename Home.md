@@ -17,13 +17,23 @@
   * https://github.com/gcrone/appfwk
 * Update the `sourcecode/dbt-build-order.cmake` file to build
   the OKS packages (`okssystem,oksdbinterfaces,oks,genconfig,oksutils,dal,oksconfig,dbe
-  and dunedaqdal`) and `coremanager` before `apfwk`
+  and dunedaqdal`) and `coremanager` before `appfwk` and `cpuburner` after `appfwk`.
 
 ## Create an OKS configuration
-Waffle here about dbe_main
+Copy the file `cpuburner/data/burn.data.xml` and edit it with the OKS database editor `dbe_main`.
+
+### Set `TDAQ_DB_PATH` environment variable
+`TDAQ_DB_PATH` is a a colon `:` separated list of paths to search for OKS configuration files. Currently to find all the necessary schema files it should include all the packages that have schema. In the `sourcecode` directory where you cloned the packages. If you want to keep your configuration data separate, you can add a directory of your choice to the end of the list:
+```
+ export TDAQ_DB_PATH=${PWD}/dunedaqdal:${PWD}/cpuburner:${HOME}/configs
+```
 
 ## Create a `JSON` configuration for `nanorc` to boot
-You can create a directory for the configuration with an empty `data` subdirectory (nanorc will complain if it can't find the data directory) and a `boot.json` like the following:
+Create a session directory for the configuration with an empty `data` subdirectory (nanorc will complain if it can't find the data directory).
+```
+ mkdir -p burn/data
+```
+ Add a `boot.json` like the following to the session directory:
 
 ```
 {
@@ -85,3 +95,7 @@ You can create a directory for the configuration with an empty `data` subdirecto
 }
 ```
 
+## Run the session with nanorc
+```
+ nanorc burn burner-session
+```

@@ -2,14 +2,14 @@
 ## Checkout and build the code
 * Create a work area based on nightly release NT23-02-18
 * Checkout the `gcrone/oksnamespace` branch of these packages
-  * https://github.com/gcrone/genconfig
-  * https://github.com/gcrone/dal
-  * https://github.com/gcrone/dbe
-  * https://github.com/gcrone/oks
-  * https://github.com/gcrone/oksconfig
-  * https://github.com/gcrone/oksdbinterfaces
-  * https://github.com/gcrone/oksutils
 * Checkout the `develop` branch of these packages
+  * https://github.com/DUNE-DAQ/genconfig
+  * https://github.com/DUNE-DAQ/dal
+  * https://github.com/DUNE-DAQ/dbe
+  * https://github.com/DUNE-DAQ/oks
+  * https://github.com/DUNE-DAQ/oksconfig
+  * https://github.com/DUNE-DAQ/oksdbinterfaces
+  * https://github.com/DUNE-DAQ/oksutils
   * https://github.com/gcrone/coremanager
   * https://github.com/gcrone/dunedaqdal
   * https://github.com/gcrone/cpuburner

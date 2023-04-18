@@ -1,7 +1,6 @@
 # Using CoreManager
 ## Checkout and build the code
 * Create a work area based on nightly release NT23-02-18
-* Checkout the `gcrone/oksnamespace` branch of these packages
 * Checkout the `develop` branch of these packages
   * https://github.com/DUNE-DAQ/genconfig
   * https://github.com/DUNE-DAQ/dal

@@ -10,10 +10,10 @@
   * https://github.com/DUNE-DAQ/oksdbinterfaces
   * https://github.com/DUNE-DAQ/oksutils
   * https://github.com/gcrone/coremanager
-  * https://github.com/gcrone/dunedaqdal
   * https://github.com/gcrone/cpuburner
 * Checkout the `gcrone/coremanager` branch of these packages
   * https://github.com/gcrone/appfwk
+  * https://github.com/gcrone/dunedaqdal
 * Update the `sourcecode/dbt-build-order.cmake` file to build
   the OKS packages (`okssystem,oksdbinterfaces,oks,genconfig,oksutils,dal,oksconfig,dbe
   and dunedaqdal`) and `coremanager` before `appfwk` and `cpuburner` after `appfwk`.

@@ -20,14 +20,15 @@
 * Set the environment variable `TDAQ_DB_PATH` (see below). This must be done before building so that the code generation from OKS schema can find the schema of included packages.
 * `dbt-build` the code.
 
-## Create an OKS configuration
-Copy the file `cpuburner/data/burn.data.xml` and edit it with the OKS database editor `dbe_main`.
-
 ### Set `TDAQ_DB_PATH` environment variable
 `TDAQ_DB_PATH` is a a colon `:` separated list of paths to search for OKS configuration files. Currently to find all the necessary schema files it should include all the packages that have schema. In the `sourcecode` directory where you cloned the packages. If you want to keep your configuration data separate, you can add a directory of your choice to the end of the list:
 ```
  export TDAQ_DB_PATH=${PWD}/dunedaqdal:${PWD}/cpuburner:${HOME}/configs
 ```
+
+### Create an OKS configuration
+Copy the file `cpuburner/data/burn.data.xml` and edit it with the OKS database editor `dbe_main`.
+See the notes in the [README](https://github.com/gcrone/dunedaqdal/tree/gcrone/coremanager#readme) in the gcrone/coremanager branch of dunedaqdal.
 
 ## Create a `JSON` configuration for `nanorc` to boot
 Create a session directory for the configuration with an empty `data` subdirectory (nanorc will complain if it can't find the data directory).

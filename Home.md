@@ -4,7 +4,6 @@
 * Checkout the `develop` branch of these packages
   * https://github.com/DUNE-DAQ/genconfig
   * https://github.com/DUNE-DAQ/dal
-  * https://github.com/DUNE-DAQ/dbe
   * https://github.com/DUNE-DAQ/oks
   * https://github.com/DUNE-DAQ/oksconfig
   * https://github.com/DUNE-DAQ/oksdbinterfaces

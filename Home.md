@@ -3,18 +3,19 @@
 * Create a work area based on nightly release NT23-02-18
 * Checkout the `develop` branch of these packages
   * https://github.com/DUNE-DAQ/genconfig
-  * https://github.com/DUNE-DAQ/dbe
   * https://github.com/DUNE-DAQ/oks
   * https://github.com/DUNE-DAQ/oksconfig
   * https://github.com/DUNE-DAQ/oksdbinterfaces
   * https://github.com/DUNE-DAQ/oksutils
-  * https://github.com/gcrone/coremanager
-  * https://github.com/gcrone/cpuburner
-* Checkout the `gcrone/coremanager` branch of these packages
+* Checkout the `gcrone/no-dal` branch of these packages
+  * https://github.com/gcrone/dbe
+* Checkout the `gcrone/Resource` branch of these packages
   * https://github.com/gcrone/appfwk
   * https://github.com/gcrone/dunedaqdal
+  * https://github.com/gcrone/coremanager
+  * https://github.com/gcrone/cpuburner
 * Update the `sourcecode/dbt-build-order.cmake` file to build
-  the OKS packages (`okssystem,oksdbinterfaces,oks,genconfig,oksutils,dal,oksconfig,dbe
+  the OKS packages (`okssystem,oksdbinterfaces,oks,genconfig,oksutils,oksconfig,dbe
   and dunedaqdal`) and `coremanager` before `appfwk` and `cpuburner` after `appfwk`.
 * Set the environment variable `TDAQ_DB_PATH` (see below). This must be done before building so that the code generation from OKS schema can find the schema of included packages.
 * `dbt-build` the code.
